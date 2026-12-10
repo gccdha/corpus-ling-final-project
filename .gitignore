@@ -1,0 +1,4 @@
+__pycache__/
+arxiv-metadata-oai-snapshot.json
+*.csv
+.ipynb_checkpoints

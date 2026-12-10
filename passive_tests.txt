@@ -1,0 +1,13 @@
+The ball was kicked.
+The ball was kicked and popped.
+The ball was painted then kicked.
+The ball was painted and kicked.
+
+We evaluate the model.
+The model was evaluated.
+To evaluate this model, we use a novel method.
+We trained the model, which was evaluated later.
+The model was effective.
+
+It was kicked.
+We expect to be informed.
